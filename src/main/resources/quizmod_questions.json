@@ -1,0 +1,640 @@
+[
+  {
+    "category": "Geografi",
+    "question": "Apa ibu kota Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Geografi",
+    "question": "Gunung tertinggi di Indonesia adalah...",
+    "options": [
+      "Puncak Jaya",
+      "Gunung Kerinci",
+      "Gunung Rinjani",
+      "Gunung Semeru"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Geografi",
+    "question": "Benua terluas di dunia adalah...",
+    "options": [
+      "Afrika",
+      "Asia",
+      "Amerika Utara",
+      "Eropa"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Geografi",
+    "question": "Selat yang memisahkan Pulau Jawa dan Pulau Sumatra adalah...",
+    "options": [
+      "Selat Malaka",
+      "Selat Bali",
+      "Selat Sunda",
+      "Selat Makassar"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Geografi",
+    "question": "Samudra terbesar di dunia adalah...",
+    "options": [
+      "Samudra Atlantik",
+      "Samudra Hindia",
+      "Samudra Arktik",
+      "Samudra Pasifik"
+    ],
+    "answer": 3
+  },
+  {
+    "category": "Geografi",
+    "question": "Apa ibu kota negara Brasil?",
+    "options": [
+      "Rio de Janeiro",
+      "Sao Paulo",
+      "Brasilia",
+      "Salvador"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Geografi",
+    "question": "Danau terluas di Indonesia adalah...",
+    "options": [
+      "Danau Toba",
+      "Danau Poso",
+      "Danau Singkarak",
+      "Danau Tempe"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Geografi",
+    "question": "Negara terkecil di dunia adalah...",
+    "options": [
+      "Monako",
+      "Vatikan",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Geografi",
+    "question": "Gurun panas terluas di dunia adalah...",
+    "options": [
+      "Gobi",
+      "Kalahari",
+      "Sahara",
+      "Gurun Arab"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Geografi",
+    "question": "Pulau terbesar di dunia adalah...",
+    "options": [
+      "Greenland",
+      "Borneo",
+      "Madagaskar",
+      "Sumatra"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Matematika",
+    "question": "Berapa hasil 12 x 12?",
+    "options": [
+      "124",
+      "144",
+      "132",
+      "154"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Matematika",
+    "question": "Akar kuadrat dari 169 adalah...",
+    "options": [
+      "12",
+      "14",
+      "13",
+      "11"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Matematika",
+    "question": "Berapa 15% dari 200?",
+    "options": [
+      "30",
+      "25",
+      "20",
+      "35"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Matematika",
+    "question": "Jumlah ketiga sudut dalam segitiga adalah...",
+    "options": [
+      "90 derajat",
+      "270 derajat",
+      "360 derajat",
+      "180 derajat"
+    ],
+    "answer": 3
+  },
+  {
+    "category": "Matematika",
+    "question": "Berapa hasil 2 pangkat 10?",
+    "options": [
+      "512",
+      "1024",
+      "2048",
+      "1000"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Matematika",
+    "question": "Berapa hasil 7 x 8?",
+    "options": [
+      "54",
+      "56",
+      "58",
+      "64"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Matematika",
+    "question": "Bilangan prima terkecil adalah...",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Matematika",
+    "question": "Berapa luas persegi dengan panjang sisi 9?",
+    "options": [
+      "18",
+      "36",
+      "81",
+      "72"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Matematika",
+    "question": "Berapa hasil 100 : 4?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "40"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Matematika",
+    "question": "Nilai pi dibulatkan ke dua angka desimal adalah...",
+    "options": [
+      "3,12",
+      "3,14",
+      "3,16",
+      "3,18"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Sejarah",
+    "question": "Proklamasi Kemerdekaan Indonesia dibacakan pada tanggal...",
+    "options": [
+      "17 Agustus 1945",
+      "17 Agustus 1944",
+      "1 Juni 1945",
+      "28 Oktober 1928"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Sejarah",
+    "question": "Presiden pertama Republik Indonesia adalah...",
+    "options": [
+      "Soeharto",
+      "Mohammad Hatta",
+      "B.J. Habibie",
+      "Soekarno"
+    ],
+    "answer": 3
+  },
+  {
+    "category": "Sejarah",
+    "question": "Perang Dunia II berakhir pada tahun...",
+    "options": [
+      "1943",
+      "1945",
+      "1947",
+      "1950"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Sejarah",
+    "question": "Candi Borobudur dibangun pada masa dinasti...",
+    "options": [
+      "Syailendra",
+      "Sanjaya",
+      "Majapahit",
+      "Mataram Islam"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Sejarah",
+    "question": "Revolusi Prancis dimulai pada tahun...",
+    "options": [
+      "1689",
+      "1776",
+      "1789",
+      "1815"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Sejarah",
+    "question": "Sumpah Pemuda diikrarkan pada tahun...",
+    "options": [
+      "1908",
+      "1928",
+      "1945",
+      "1950"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Sejarah",
+    "question": "Kerajaan Hindu tertua di Indonesia adalah...",
+    "options": [
+      "Kutai",
+      "Majapahit",
+      "Sriwijaya",
+      "Singasari"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Sejarah",
+    "question": "Pertempuran 10 November 1945 terjadi di kota...",
+    "options": [
+      "Bandung",
+      "Semarang",
+      "Surabaya",
+      "Medan"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Sejarah",
+    "question": "Tembok Berlin runtuh pada tahun...",
+    "options": [
+      "1979",
+      "1985",
+      "1989",
+      "1995"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Film",
+    "question": "Siapa sutradara film Titanic (1997)?",
+    "options": [
+      "Steven Spielberg",
+      "James Cameron",
+      "Christopher Nolan",
+      "Ridley Scott"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Film",
+    "question": "Film animasi Finding Nemo diproduksi oleh studio...",
+    "options": [
+      "DreamWorks",
+      "Pixar",
+      "Illumination",
+      "Studio Ghibli"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Film",
+    "question": "Siapa pemeran Jack Sparrow dalam Pirates of the Caribbean?",
+    "options": [
+      "Orlando Bloom",
+      "Brad Pitt",
+      "Johnny Depp",
+      "Tom Cruise"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Film",
+    "question": "Film Laskar Pelangi disutradarai oleh...",
+    "options": [
+      "Riri Riza",
+      "Joko Anwar",
+      "Hanung Bramantyo",
+      "Garin Nugroho"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Film",
+    "question": "Karakter Simba muncul dalam film...",
+    "options": [
+      "Madagascar",
+      "The Lion King",
+      "Tarzan",
+      "Zootopia"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Film",
+    "question": "Film Parasite yang memenangkan Oscar Film Terbaik berasal dari negara...",
+    "options": [
+      "Jepang",
+      "Tiongkok",
+      "Korea Selatan",
+      "Thailand"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Film",
+    "question": "Film Spirited Away diproduksi oleh studio...",
+    "options": [
+      "Studio Ghibli",
+      "Toei Animation",
+      "Madhouse",
+      "Pixar"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Film",
+    "question": "Siapa pemeran Iron Man dalam Marvel Cinematic Universe?",
+    "options": [
+      "Chris Evans",
+      "Robert Downey Jr.",
+      "Chris Hemsworth",
+      "Mark Ruffalo"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Film",
+    "question": "Siapa nama manusia salju di film Frozen?",
+    "options": [
+      "Olaf",
+      "Sven",
+      "Kristoff",
+      "Hans"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Film",
+    "question": "Penyihir muda berparut petir di dahi dalam film terkenal bernama...",
+    "options": [
+      "Percy Jackson",
+      "Harry Potter",
+      "Peter Pan",
+      "Frodo Baggins"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Sains",
+    "question": "Apa simbol kimia untuk emas?",
+    "options": [
+      "Ag",
+      "Fe",
+      "Au",
+      "Gd"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Sains",
+    "question": "Planet yang paling dekat dengan Matahari adalah...",
+    "options": [
+      "Venus",
+      "Merkurius",
+      "Mars",
+      "Bumi"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Sains",
+    "question": "Gas yang paling banyak di atmosfer Bumi adalah...",
+    "options": [
+      "Oksigen",
+      "Karbon dioksida",
+      "Nitrogen",
+      "Argon"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Sains",
+    "question": "Satuan gaya dalam Sistem Internasional (SI) adalah...",
+    "options": [
+      "Joule",
+      "Watt",
+      "Pascal",
+      "Newton"
+    ],
+    "answer": 3
+  },
+  {
+    "category": "Sains",
+    "question": "Rumus kimia air adalah...",
+    "options": [
+      "CO2",
+      "H2O",
+      "O2",
+      "NaCl"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Sains",
+    "question": "Mamalia terbesar di dunia adalah...",
+    "options": [
+      "Gajah Afrika",
+      "Hiu paus",
+      "Paus biru",
+      "Jerapah"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Sains",
+    "question": "Tulang terpanjang pada tubuh manusia adalah...",
+    "options": [
+      "Tulang paha (femur)",
+      "Tulang kering (tibia)",
+      "Tulang lengan atas (humerus)",
+      "Tulang belakang"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Sains",
+    "question": "Proses tumbuhan membuat makanan dengan bantuan cahaya matahari disebut...",
+    "options": [
+      "Respirasi",
+      "Fotosintesis",
+      "Fermentasi",
+      "Transpirasi"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Sains",
+    "question": "Kecepatan cahaya di ruang hampa kira-kira...",
+    "options": [
+      "300.000 km per detik",
+      "30.000 km per detik",
+      "3.000 km per detik",
+      "3 juta km per detik"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Umum",
+    "question": "Bahan untuk membuat portal Nether di Minecraft adalah...",
+    "options": [
+      "Obsidian",
+      "Bedrock",
+      "Netherrack",
+      "Glowstone"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Umum",
+    "question": "Mob Minecraft yang takut pada kucing adalah...",
+    "options": [
+      "Zombie",
+      "Skeleton",
+      "Creeper",
+      "Enderman"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Umum",
+    "question": "Berapa pemain sepak bola per tim yang ada di lapangan?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Umum",
+    "question": "Mata uang negara Jepang adalah...",
+    "options": [
+      "Won",
+      "Yen",
+      "Yuan",
+      "Ringgit"
+    ],
+    "answer": 1
+  },
+  {
+    "category": "Umum",
+    "question": "Hewan darat tercepat di dunia adalah...",
+    "options": [
+      "Singa",
+      "Kuda",
+      "Cheetah",
+      "Antelop"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Umum",
+    "question": "Campuran warna biru dan kuning menghasilkan warna...",
+    "options": [
+      "Ungu",
+      "Oranye",
+      "Hijau",
+      "Cokelat"
+    ],
+    "answer": 2
+  },
+  {
+    "category": "Umum",
+    "question": "Bijih apa yang menjadi bahan dasar Netherite di Minecraft?",
+    "options": [
+      "Ancient Debris",
+      "Nether Quartz",
+      "Diamond Ore",
+      "Gilded Blackstone"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Umum",
+    "question": "Siapa pembuat asli game Minecraft?",
+    "options": [
+      "Markus Persson (Notch)",
+      "Gabe Newell",
+      "Hideo Kojima",
+      "Shigeru Miyamoto"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Umum",
+    "question": "Olahraga yang dipertandingkan di Piala Thomas adalah...",
+    "options": [
+      "Bulu tangkis",
+      "Tenis meja",
+      "Voli",
+      "Basket"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "Umum",
+    "question": "Minecraft Java Edition ditulis dengan bahasa pemrograman...",
+    "options": [
+      "Python",
+      "C#",
+      "Java",
+      "Go"
+    ],
+    "answer": 2
+  }
+]
