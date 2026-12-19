@@ -28,6 +28,7 @@ public class QuizScreen extends Screen {
     private final QuestionPayload data;
     private final long deadlineMs;
     private boolean answered = false;
+    private boolean drawingBackground = false;
 
     private int panelLeft;
     private int panelTop;
@@ -85,9 +86,20 @@ public class QuizScreen extends Screen {
         return false;
     }
 
+    // Latar gelap sederhana tanpa blur. Blur bawaan hanya boleh dipanggil sekali per frame dan
+    // bikin crash ("Can only blur once per frame"), jadi pemanggilan dari luar diabaikan.
+    @Override
+    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
+        if (drawingBackground) {
+            graphics.fill(0, 0, this.width, this.height, 0xA0000000);
+        }
+    }
+
     @Override
     public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
+        drawingBackground = true;
         this.extractBackground(graphics, mouseX, mouseY, delta);
+        drawingBackground = false;
 
         // Panel
         graphics.fill(panelLeft - 2, panelTop - 2, panelLeft + panelWidth + 2, panelTop + panelHeight + 2, PANEL_BORDER);
